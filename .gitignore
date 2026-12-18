@@ -1,0 +1,22 @@
+# Local builds, precompiled dependencies and render output
+/build/
+/output/
+
+# Blender backups (keep .blend source files)
+*.blend[0-9]*
+*.blend@
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.pytest_cache/
+
+# IDE and local temporary files
+.vs/
+.vscode/
+.idea/
+*.log
+*.tmp
+Thumbs.db

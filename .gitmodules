@@ -1,0 +1,3 @@
+[submodule "engine/blender"]
+	path = engine/blender
+	url = https://github.com/zjq0327/blender.git
